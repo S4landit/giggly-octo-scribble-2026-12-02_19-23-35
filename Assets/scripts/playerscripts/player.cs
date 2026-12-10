@@ -48,7 +48,7 @@ public class player : MonoBehaviour
         if (collider.gameObject.CompareTag("Ground"))
         {
             jumps = defaultjumps;
-            speed = 5.5f;
+            //speed = 5.5f;
         }
         if (collider.gameObject.CompareTag("Damage")) {
             hp -= 25;

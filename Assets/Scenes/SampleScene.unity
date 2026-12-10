@@ -1927,7 +1927,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8f0e9732de78ff34f8f4c8feca5bd7aa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::player
-  speed: 5
+  speed: 5.5
   collider: {fileID: 1997754675}
   jumps: 2
   jumppower: 5.5
